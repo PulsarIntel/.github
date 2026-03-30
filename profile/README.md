@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PulsarIntel/pulsar/main/frontend/public/banner_1.jpg" alt="Pulsar" width="100%" />
+  <img src="https://github.com/PulsarIntel/.github/blob/main/profile/banner.jpg?raw=true" alt="Pulsar" width="100%" />
 </p>
 
 <p align="center">
